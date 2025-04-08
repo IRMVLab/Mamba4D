@@ -1,4 +1,4 @@
-# (CVPR 2025) Mamba4D: Efficient Long-Sequence Point Cloud Video Understanding with Disentangled Spatial-Temporal State Space Models
+# (CVPR 2025) Mamba4D: Efficient 4D Point Cloud Video Understanding with Disentangled Spatial-Temporal State Space Models
 ## 📣 News
 - **[8/April/2025]** We have released the main codes for human action recognition and 4D semantic segmentation.
 - **[27/Feb/2025]** Our paper has been accepted by **CVPR 2025**! 🥳🥳🥳 
@@ -7,8 +7,8 @@ Point cloud videos can faithfully capture real-world spatial geometries and temp
 5.36 speed-up.
 
 ## Installation
-1. MAMBA
-The mamba environment is installed by pulling the docker image.
+1. Mamba
+    The mamba environment is installed by pulling the docker image.
     Create container and install the following libraries.
 2. KNN_CUDA
     Follow [KNN_CUDA ](https://github.com/unlimblue/KNN_CUDA) to install.
@@ -28,6 +28,7 @@ python3 train-msr.py  --data-path <Path to MSR-Action3D> --output_dir <Path to o
 ```sh
 python3 train-msr.py --intra False --data-path <Path to MSR-Action3D> --output_dir <Path to output>
 ```
+
 ### 4D Semantic Segmentation
 ```sh
 python3 train-syn.py \
@@ -41,3 +42,13 @@ python3 train-syn.py \
 - [P4Transformer](https://github.com/hehefan/P4Transformer)
 - [Mamba](https://github.com/state-spaces/mamba)
 - [PointMamba](https://github.com/LMD0311/PointMamba)
+
+## Citation
+```
+@article{liu2024mamba4d,
+  title={Mamba4d: Efficient long-sequence point cloud video understanding with disentangled spatial-temporal state space models},
+  author={Liu, Jiuming and Han, Jinru and Liu, Lihao and Aviles-Rivero, Angelica I and Jiang, Chaokang and Liu, Zhe and Wang, Hesheng},
+  journal={arXiv preprint arXiv:2405.14338},
+  year={2024}
+}
+```
